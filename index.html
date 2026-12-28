@@ -3,30 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aurelia Roasters — Single-Origin Coffee &amp; Precision Grounds</title>
-  <meta name="description" content="Small-batch, ethically sourced specialty coffee beans and precision-ground roasts, roasted to order and shipped within 24 hours." />
+  <title>Aurelia Brew — Craft Instant Coffee Sachets &amp; Compostable Pods</title>
+  <meta name="description" content="Café-grade micro-ground instant coffee sachets, matcha-espresso sticks, cold brew concentrate pods, and compostable espresso capsules." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
   <div class="announcement-bar">
-    Roasted to order Tuesday &amp; Friday · Complimentary shipping over $50 · Code <span>FIRSTCUP15</span>
+    Café-grade coffee in 10 seconds · Free shipping over $50 · Use code <span>FIRSTCUP15</span> for 15% off
   </div>
 
   <header class="site-header">
     <div class="container nav-inner">
       <a href="#" class="brand-logo">
         <div class="brand-mark">A</div>
-        <span class="brand-name">Aurelia</span>
+        <span class="brand-name">Aurelia Brew</span>
       </a>
       <ul class="nav-links">
-        <li><a href="#catalog">Roasts</a></li>
-        <li><a href="#quiz">Roast Finder</a></li>
-        <li><a href="#brew-guide">Brew Guide</a></li>
-        <li><a href="#story">Philosophy</a></li>
+        <li><a href="#catalog">Sachets &amp; Pods</a></li>
+        <li><a href="#quiz">Flavor Finder</a></li>
+        <li><a href="#brew-guide">10s Ritual</a></li>
+        <li><a href="#story">Our Craft</a></li>
       </ul>
       <div class="nav-actions">
         <button class="cart-btn" id="openCartBtn" aria-label="Open shopping bag">
@@ -40,81 +40,104 @@
   <section class="hero">
     <div class="container hero-grid">
       <div>
-        <div class="eyebrow">Micro-Lot Specialty Roastery</div>
-        <h1>Single-origin beans &amp; <em>precision grounds</em>, roasted for clarity.</h1>
+        <div class="eyebrow">Micro-Ground Sachets &amp; Precision Pods</div>
+        <h1>Barista-level coffee in <em>ten seconds</em>, anywhere.</h1>
         <p class="hero-desc">
-          Top-1% Arabica harvests sourced directly from high-altitude family estates—convection roasted in small batches and burr-ground to your exact brewer on demand.
+          Tear, pour, stir—or drop in a compostable espresso pod. We freeze-lock 100% specialty Arabica micro-grounds and single-origin concentrates so every cup tastes freshly pulled.
         </p>
         <div class="hero-ctas">
-          <a href="#catalog" class="btn btn-bronze">Explore Current Harvest</a>
-          <a href="#quiz" class="btn btn-outline-light">Find Your Roast</a>
+          <a href="#catalog" class="btn btn-primary">Shop Sachets &amp; Pods</a>
+          <a href="#quiz" class="btn btn-outline-light">Take Flavor Quiz</a>
         </div>
         <div class="hero-metrics">
           <div>
-            <div class="metric-val">88.5+</div>
-            <div class="metric-label">SCA Cup Score</div>
-          </div>
-          <div>
-            <div class="metric-val">24 hrs</div>
-            <div class="metric-label">Roast to Dispatch</div>
+            <div class="metric-val">10 sec</div>
+            <div class="metric-label">Hot or Iced Prep</div>
           </div>
           <div>
             <div class="metric-val">100%</div>
-            <div class="metric-label">Direct Traceability</div>
+            <div class="metric-label">Compostable Pods</div>
+          </div>
+          <div>
+            <div class="metric-val">Zero</div>
+            <div class="metric-label">Fillers or Preservatives</div>
           </div>
         </div>
       </div>
 
       <div class="hero-showcase">
-        <span class="showcase-tag">Featured Harvest · Lot 04</span>
+        <span class="showcase-tag">Best Seller · 14 Sachets</span>
         <div class="showcase-visual" id="heroBagVisual"></div>
         <div class="showcase-info">
-          <h3>Ethiopia Yirgacheffe Kochere</h3>
-          <p class="showcase-notes">Jasmine Blossom · Bergamot · White Peach</p>
+          <h3>Velvet Caramel Instant Sticks</h3>
+          <p class="showcase-notes">Salted Caramel · Roasted Hazelnut · Creamy Crema</p>
           <div class="showcase-meta">
-            <span>2,050m · Washed</span>
-            <button class="btn btn-bronze btn-sm" onclick="openProductModal('ethiopia-yirgacheffe')">Select — $22</button>
+            <span>Dissolves Hot or Iced</span>
+            <button class="btn btn-house btn-sm" onclick="openProductModal('velvet-caramel-sachets')">Select Pack — $18</button>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <div class="trust-strip">
+  <div class="spotlight-strip">
     <div class="container trust-grid">
-      <div class="trust-item">Nitrogen-Flushed Freshness</div>
-      <div class="trust-item">Mahlkönig EK43 Burr Ground</div>
-      <div class="trust-item">15% Off Monthly Subscriptions</div>
-      <div class="trust-item">Compostable Valve Packaging</div>
+      <div class="trust-item"><span>✦</span> Freeze-Dried Micro-Grounds</div>
+      <div class="trust-item"><span>✦</span> Nespresso® Compatible Pods</div>
+      <div class="trust-item"><span>✦</span> Dissolves in Cold Milk</div>
+      <div class="trust-item"><span>✦</span> 15% Off Monthly Auto-Ship</div>
     </div>
   </div>
 
   <section class="section" id="catalog">
     <div class="container">
+      <div class="feature-split">
+        <div class="feature-tile mint">
+          <div>
+            <div class="eyebrow" style="color: var(--green-siren);">Zero Equipment Needed</div>
+            <h3>Micro-Ground Instant Sachets</h3>
+            <p style="font-size: 0.92rem; margin-bottom: 20px;">Tear open a nitrogen-sealed stick, add hot or ice-cold water/milk, and enjoy velvety café crema in seconds.</p>
+          </div>
+          <div>
+            <button class="btn btn-house btn-sm" onclick="filterByFormat('sachets')">Browse Sachets</button>
+          </div>
+        </div>
+        <div class="feature-tile house">
+          <div>
+            <div class="eyebrow">Home Espresso Bar</div>
+            <h3>Compostable Espresso Pods</h3>
+            <p style="font-size: 0.92rem; color: var(--ink-light-muted); margin-bottom: 20px;">Precision-tamped specialty Arabica in plant-based capsules—engineered for rich, tiger-striped crema.</p>
+          </div>
+          <div>
+            <button class="btn btn-outline-light btn-sm" onclick="filterByFormat('pods')">Browse Pods</button>
+          </div>
+        </div>
+      </div>
+
       <div class="section-header">
         <div>
-          <div class="eyebrow">Current Harvest</div>
-          <h2 class="section-title">Beans, Grounds &amp; Tasting Flights</h2>
+          <div class="eyebrow" style="color: var(--green-siren);">The Pantry</div>
+          <h2 class="section-title">Instant Sachets, Pods &amp; Discovery Boxes</h2>
         </div>
         <p class="section-subtitle">
-          Available as whole bean or precision-ground for espresso, pour over, drip, French press, or cold brew.
+          Choose single boxes, 2-packs, or 4-pack family bundles. Subscribe for 15% off every refill.
         </p>
       </div>
 
       <div class="catalog-controls">
         <div class="filter-pills" id="categoryFilters">
-          <button class="filter-pill active" data-category="all">All Roasts</button>
-          <button class="filter-pill" data-category="single-origin">Single Origin</button>
-          <button class="filter-pill" data-category="espresso">Espresso &amp; Dark</button>
-          <button class="filter-pill" data-category="cold-brew">Cold Brew &amp; Decaf</button>
-          <button class="filter-pill" data-category="tasting">Tasting Sets</button>
+          <button class="filter-pill active" data-category="all">All Formats</button>
+          <button class="filter-pill" data-category="sachets">Instant Sachets</button>
+          <button class="filter-pill" data-category="pods">Espresso Pods</button>
+          <button class="filter-pill" data-category="cold-pods">Cold Brew Pods</button>
+          <button class="filter-pill" data-category="bundles">Variety Boxes</button>
         </div>
 
         <div class="catalog-right-controls">
-          <input type="search" id="searchInput" class="search-input" placeholder="Search origin or notes..." />
-          <select id="roastFilter" class="select-control" aria-label="Filter by roast level">
+          <input type="search" id="searchInput" class="search-input" placeholder="Search caramel, matcha, pods..." />
+          <select id="roastFilter" class="select-control" aria-label="Filter by roast">
             <option value="all">All Roasts</option>
-            <option value="Light">Light Roast</option>
+            <option value="Blonde">Blonde Roast</option>
             <option value="Medium">Medium Roast</option>
             <option value="Dark">Dark Roast</option>
           </select>
@@ -134,28 +157,27 @@
     <div class="container">
       <div class="quiz-card">
         <div>
-          <div class="eyebrow">Curated Pairing</div>
-          <h2 class="section-title" style="color: var(--ink-light); margin-bottom: 14px;">Find Your Ideal Roast &amp; Grind</h2>
-          <p style="color: var(--ink-light-muted); margin-bottom: 28px; font-size: 0.95rem;">
-            Select your brewing method and preferred tasting profile for a tailored origin and grind recommendation.
+          <div class="eyebrow">10-Second Match</div>
+          <h2 class="section-title" style="color: #fff; margin-bottom: 14px;">Find Your Instant Ritual</h2>
+          <p style="color: var(--ink-light-muted); margin-bottom: 26px;">
+            Tell us how you drink your coffee—we'll match you with the ideal sachet, concentrate pod, or capsule.
           </p>
 
           <div>
-            <div class="option-label" style="color: var(--bronze);">1. Brewing Method</div>
-            <div class="quiz-options" data-quiz-group="brew">
-              <button class="quiz-opt active" data-val="Pour Over">Pour Over / V60</button>
-              <button class="quiz-opt" data-val="Espresso">Espresso</button>
-              <button class="quiz-opt" data-val="French Press">French Press</button>
-              <button class="quiz-opt" data-val="Cold Brew">Cold Brew</button>
+            <div class="option-label" style="color: var(--green-mint);">1. Preferred Format</div>
+            <div class="quiz-options" data-quiz-group="format">
+              <button class="quiz-opt active" data-val="sachet">Instant Sachets (No Machine)</button>
+              <button class="quiz-opt" data-val="pod">Espresso Pods (Capsule Machine)</button>
+              <button class="quiz-opt" data-val="iced">Iced / Cold Brew Pods</button>
             </div>
           </div>
 
           <div>
-            <div class="option-label" style="color: var(--bronze);">2. Tasting Profile</div>
+            <div class="option-label" style="color: var(--green-mint);">2. Flavor Vibe</div>
             <div class="quiz-options" data-quiz-group="flavor">
-              <button class="quiz-opt active" data-val="floral">Floral &amp; Stone Fruit</button>
-              <button class="quiz-opt" data-val="chocolate">Cacao &amp; Roasted Nut</button>
-              <button class="quiz-opt" data-val="bold">Deep &amp; Molasses</button>
+              <button class="quiz-opt active" data-val="sweet">Caramel, Vanilla &amp; Creamy</button>
+              <button class="quiz-opt" data-val="classic">Bold Cocoa &amp; Espresso</button>
+              <button class="quiz-opt" data-val="bright">Light, Smooth &amp; Matcha</button>
             </div>
           </div>
         </div>
@@ -169,67 +191,65 @@
     <div class="container">
       <div class="section-header">
         <div>
-          <div class="eyebrow">Extraction Standards</div>
-          <h2 class="section-title">Dial-In Brew Ratios</h2>
+          <div class="eyebrow" style="color: var(--green-siren);">Zero Guesswork</div>
+          <h2 class="section-title">How to Mix in 10 Seconds</h2>
         </div>
         <p class="section-subtitle">
-          Every ground order is calibrated on flat steel burrs immediately prior to nitrogen-flushed sealing.
+          Engineered for instant dissolution in both hot water and chilled milk—no clumps, no waiting.
         </p>
       </div>
 
       <div class="brew-grid">
         <div class="brew-card">
-          <h3>Pour Over</h3>
-          <p style="font-size: 0.84rem; color: var(--ink-secondary);">Aromatic clarity for light single origins.</p>
+          <h3>Hot Americano Stick</h3>
+          <p style="font-size: 0.85rem; color: var(--ink-muted);">Clean, aromatic cup at your desk or on a flight.</p>
           <div class="brew-spec">
-            <div><span>Grind</span><strong>Medium-Fine</strong></div>
-            <div><span>Ratio</span><strong>1 : 16</strong></div>
-            <div><span>Temp</span><strong>94°C / 201°F</strong></div>
-            <div><span>Time</span><strong>2:45 – 3:15</strong></div>
+            <div><span>Format</span><strong>1 Sachet</strong></div>
+            <div><span>Liquid</span><strong>220ml Hot Water</strong></div>
+            <div><span>Prep Time</span><strong>10 Seconds</strong></div>
           </div>
         </div>
         <div class="brew-card">
-          <h3>Espresso</h3>
-          <p style="font-size: 0.84rem; color: var(--ink-secondary);">Syrupy body and dense, sweet crema.</p>
+          <h3>Iced Oat Latte</h3>
+          <p style="font-size: 0.85rem; color: var(--ink-muted);">Velvety iced café drink without a blender.</p>
           <div class="brew-spec">
-            <div><span>Grind</span><strong>Fine</strong></div>
-            <div><span>Ratio</span><strong>1 : 2 (18g → 36g)</strong></div>
-            <div><span>Temp</span><strong>93°C / 199°F</strong></div>
-            <div><span>Time</span><strong>27 – 32 sec</strong></div>
+            <div><span>Format</span><strong>1 Sachet / Cold Pod</strong></div>
+            <div><span>Liquid</span><strong>200ml Iced Oat Milk</strong></div>
+            <div><span>Prep Time</span><strong>12 Seconds</strong></div>
           </div>
         </div>
         <div class="brew-card">
-          <h3>French Press</h3>
-          <p style="font-size: 0.84rem; color: var(--ink-secondary);">Full-bodied immersion with velvety texture.</p>
+          <h3>Pod Espresso Shot</h3>
+          <p style="font-size: 0.85rem; color: var(--ink-muted);">Rich crema from any OriginalLine brewer.</p>
           <div class="brew-spec">
-            <div><span>Grind</span><strong>Coarse</strong></div>
-            <div><span>Ratio</span><strong>1 : 15</strong></div>
-            <div><span>Temp</span><strong>95°C / 203°F</strong></div>
-            <div><span>Time</span><strong>4:00 min</strong></div>
+            <div><span>Format</span><strong>1 Compostable Pod</strong></div>
+            <div><span>Setting</span><strong>40ml Espresso</strong></div>
+            <div><span>Prep Time</span><strong>25 Seconds</strong></div>
           </div>
         </div>
         <div class="brew-card">
-          <h3>Cold Brew</h3>
-          <p style="font-size: 0.84rem; color: var(--ink-secondary);">Low-acid, sweet cocoa concentrate.</p>
+          <h3>Cold Brew Tonic</h3>
+          <p style="font-size: 0.85rem; color: var(--ink-muted);">Crisp afternoon refresher over ice.</p>
           <div class="brew-spec">
-            <div><span>Grind</span><strong>Extra Coarse</strong></div>
-            <div><span>Ratio</span><strong>1 : 8</strong></div>
-            <div><span>Temp</span><strong>Filtered Cold</strong></div>
-            <div><span>Time</span><strong>14 – 16 hrs</strong></div>
+            <div><span>Format</span><strong>1 Liquid Pod</strong></div>
+            <div><span>Liquid</span><strong>180ml Tonic + Ice</strong></div>
+            <div><span>Prep Time</span><strong>10 Seconds</strong></div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section story-section" id="story">
-    <div class="container story-grid">
-      <div>
-        <div class="eyebrow">Our Philosophy</div>
-        <h2 class="section-title">From High-Altitude Soil to Your Morning Ritual</h2>
+  <section class="section" id="story" style="background: var(--bg-linen); border-top: 1px solid var(--hairline);">
+    <div class="container">
+      <div class="section-header" style="margin-bottom: 20px;">
+        <div>
+          <div class="eyebrow" style="color: var(--green-siren);">Why Instant Craft?</div>
+          <h2 class="section-title">Brewed First. Freeze-Locked at Peak Aroma.</h2>
+        </div>
       </div>
-      <p style="color: var(--ink-secondary); font-size: 0.98rem; line-height: 1.85;">
-        We partner directly with smallholder cooperatives above 1,700 meters, paying at least 2.4× Fair Trade minimums for meticulously sorted micro-lots. Each batch is profiled on a convection-driven Loring Smart Roaster to preserve delicate terroir—whether you grind fresh at home or let us dial in your precision grind minutes before sealing.
+      <p style="max-width: 780px; color: var(--ink-muted); font-size: 1rem; line-height: 1.8;">
+        Unlike conventional instant coffee cooked at harsh temperatures, Aurelia Brew extracts specialty-grade Arabica through slow, low-pressure percolation, then sub-zero freeze-dries the brew into micro-crystals. Paired with our plant-based compostable espresso pods, you get true café sweetness without plastic waste or bulky machines.
       </p>
     </div>
   </section>
@@ -237,12 +257,12 @@
   <section class="newsletter">
     <div class="container newsletter-inner">
       <div>
-        <h3 style="font-family: var(--font-serif); font-size: 1.8rem; font-weight: 500; margin-bottom: 4px;">Private Micro-Lot Releases</h3>
-        <p style="color: var(--ink-secondary); font-size: 0.9rem;">Receive harvest notes and early access to limited lots.</p>
+        <h3 style="font-family: var(--font-serif); font-size: 1.75rem; margin-bottom: 4px;">Join the Green Cup Club</h3>
+        <p style="font-size: 0.92rem;">Get early access to seasonal sachet drops (Pumpkin Spice, Pistachio Latte &amp; more).</p>
       </div>
       <form class="newsletter-form" id="newsletterForm">
         <input type="email" required placeholder="you@example.com" aria-label="Email address" />
-        <button type="submit" class="btn btn-primary">Subscribe</button>
+        <button type="submit" class="btn btn-house">Join &amp; Save 15%</button>
       </form>
     </div>
   </section>
@@ -251,38 +271,38 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <div class="brand-name" style="color: var(--ink-light); margin-bottom: 10px;">Aurelia Roasters</div>
-          <p style="max-width: 280px;">Small-batch specialty coffee beans &amp; precision grounds. Roasted fresh twice weekly.</p>
+          <div class="brand-name" style="color: #fff; margin-bottom: 10px;">Aurelia Brew</div>
+          <p style="max-width: 280px;">Specialty instant coffee sachets, cold brew concentrates, and compostable espresso pods.</p>
         </div>
         <div>
-          <div class="footer-heading">Collection</div>
+          <div class="footer-heading">Shop</div>
           <ul class="footer-links">
-            <li><a href="#catalog">Single Origin</a></li>
-            <li><a href="#catalog">Espresso Blends</a></li>
-            <li><a href="#catalog">Cold Brew &amp; Decaf</a></li>
-            <li><a href="#catalog">Tasting Flights</a></li>
+            <li><a href="#catalog">Instant Sachets</a></li>
+            <li><a href="#catalog">Espresso Pods</a></li>
+            <li><a href="#catalog">Cold Brew Pods</a></li>
+            <li><a href="#catalog">Variety Boxes</a></li>
           </ul>
         </div>
         <div>
-          <div class="footer-heading">Journal</div>
+          <div class="footer-heading">Brewing</div>
           <ul class="footer-links">
-            <li><a href="#quiz">Roast Finder</a></li>
-            <li><a href="#brew-guide">Brew Ratios</a></li>
-            <li><a href="#story">Direct Trade</a></li>
+            <li><a href="#quiz">Flavor Finder</a></li>
+            <li><a href="#brew-guide">10-Second Recipes</a></li>
+            <li><a href="#story">Compostable Pledge</a></li>
           </ul>
         </div>
         <div>
-          <div class="footer-heading">Roastery</div>
+          <div class="footer-heading">Support</div>
           <ul class="footer-links">
-            <li>hello@aureliaroasters.com</li>
-            <li>Mon–Fri · 8am – 5pm</li>
-            <li>Code: FIRSTCUP15</li>
+            <li>hello@aureliabrew.com</li>
+            <li>Mon–Fri · 8am – 6pm</li>
+            <li>Promo: FIRSTCUP15</li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 Aurelia Roasters.</span>
-        <span>Crafted for specialty coffee lovers.</span>
+        <span>© 2026 Aurelia Brew.</span>
+        <span>Crafted for effortless daily coffee.</span>
       </div>
     </div>
   </footer>
@@ -295,7 +315,7 @@
       <button class="close-btn" id="closeCartBtn" aria-label="Close bag">&times;</button>
     </div>
     <div class="shipping-progress">
-      <div id="shippingMsg">Add $50.00 for complimentary shipping</div>
+      <div id="shippingMsg">Add $50.00 for free express shipping</div>
       <div class="progress-track">
         <div class="progress-fill" id="shippingFill" style="width: 0%;"></div>
       </div>
@@ -307,10 +327,10 @@
         <button class="btn btn-ghost btn-sm" id="applyPromoBtn">Apply</button>
       </div>
       <div class="summary-row"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
-      <div class="summary-row" id="discountRow" style="display: none; color: var(--olive);">
+      <div class="summary-row" id="discountRow" style="display: none; color: var(--green-siren); font-weight:600;">
         <span>Promo (15%)</span><span id="cartDiscount">-$0.00</span>
       </div>
-      <div class="summary-row"><span>Shipping</span><span id="cartShipping">$6.00</span></div>
+      <div class="summary-row"><span>Shipping</span><span id="cartShipping">$5.00</span></div>
       <div class="summary-row summary-total"><span>Total</span><span id="cartTotal">$0.00</span></div>
       <button class="btn btn-primary" id="checkoutBtn" style="width: 100%;">Checkout</button>
     </div>
